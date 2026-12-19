@@ -67,4 +67,4 @@ never reaches the repository.
 
 ## License
 
-MIT.
+MITNC-1.0 — see [LICENSE](LICENSE).
